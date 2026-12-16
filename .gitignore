@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.taste-skill/
+.vscode/
+.env.local
+dist/
