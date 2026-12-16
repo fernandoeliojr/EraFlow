@@ -4,3 +4,5 @@ node_modules/
 .vscode/
 .env.local
 dist/
+AGENTS.md
+taste-skill/
